@@ -1,0 +1,59 @@
+body 
+{
+    margin: 0;
+    background-image: url("restaurant.png");
+    background-size: cover;  
+    color: rgb(0, 123, 255); 
+}
+.nav
+{
+    background-color: rgb(192, 226, 255);
+    border: 5px;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.nav a 
+{ 
+    color: rgb(139, 0, 32); 
+    margin: 0 20px; 
+}
+.footer 
+{ 
+    background-color: rgb(191, 80, 255); 
+    color: black; 
+    width: 100%; 
+    text-align: center; 
+    padding: 3px; 
+    position: fixed; 
+    bottom: 0; 
+}
+h1 
+{ 
+    color: rgb(245, 245, 245); 
+    font-size: 80px; 
+    margin: 80px  20px; 
+}
+h2 
+{ 
+    font-weight: normal; 
+    font-size: 35px; 
+    margin:25px; 
+}
+p 
+{ 
+    text-align: center; 
+    font-size: 18px; 
+}
+.pics 
+{ 
+    text-align: center; 
+}
+.pics img 
+{ 
+    width: 400px; 
+    height: 200px; 
+    margin: 20px; 
+}
